@@ -10,6 +10,7 @@ from discord.ext import commands, tasks
 from discord import Embed, ui, app_commands
 
 guild_id = #server_id_here
+
 bottoken = "bottokenhere"
 
 intents = discord.Intents.default()
