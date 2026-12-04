@@ -16,7 +16,6 @@ intents = discord.Intents.default()
 client = discord.Client(intents=intents)
 tree = app_commands.CommandTree(client)
 
-
 def gen_problem():
     # generate the integral
     problem_type = random.choice(["substitution", "by_parts", "trig", "partial_fractions", "exp_trig"])
